@@ -30,3 +30,17 @@
 * index on rating, unique: false
 * index on available_times, unique: false
 * index on available_dates, unique: false
+
+# reviews
+| column name	  | data type	| details |
+| ------------- |:-------------:| -----:|
+|id	          |integer	|not null, primary key|
+|user_id	          |integer	|not null, indexed, foreign key|
+|resturant_id	          |integer	|not null, indexed, foreign key|
+|comment	  |string	|not null|
+|rating	  |float	|not null|
+|created_at	  |datetime	|not null|
+|updated_at	  |datetime	|not null|
+
+* index on user_id, unique: false
+* index on resturant_id, unique: false
