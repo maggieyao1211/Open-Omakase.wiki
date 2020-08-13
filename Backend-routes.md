@@ -2,7 +2,7 @@
 * GET / StaticPagesController#root
 
 # users
-* GET /api/users - returns the user information and its reviews for each resturant
+* GET /api/users - returns the user information and its reviews for each restaurant
 * POST /api/users - sign up
 
 # session
@@ -10,10 +10,15 @@
 * DELETE /api/session - log out
 
 # resturants
-* GET /api/resturants - returns relevant resturants (filtered by data/params)
-* GET /api/resturants/:id - returns resturant
-* POST /api/resturants - creates a resturant
+* GET /api/restaurants - returns relevant restaurants (filtered by data/params)
+* GET /api/restaurants/:id - returns restaurant
+* POST /api/restaurants - creates a restaurant
+* PATCH /api/restaurants - updates a restaurant
 
 # reviews
-* GET /api/resturants/:resturant_id/reviews - returns reviews for this resturant
-* POST /api/resturants/:resturant_id/reviews - creates a review for a resturant
+* GET /api/restaurants/:restaurant_id/reviews - returns reviews for this restaurant
+* POST /api/restaurants/:restaurant_id/reviews - creates a review for a restaurant
+
+# reservations
+* GET /api/restaurants/:restaurant_id/reservations - returns reviews for this restaurant
+* POST /api/restaurants/:restaurant_id/reviews - creates a review for a restaurant
