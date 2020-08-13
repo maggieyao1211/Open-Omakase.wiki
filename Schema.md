@@ -18,7 +18,7 @@
 | ------------- |:-------------:| -----:|
 |id	          |integer	|not null, primary key|
 |name	  |string	|not null, indexed|
-|price_level	          |string	|not null, indexed|
+|price_level	        |integer	|not null, indexed|
 |rating   |float	|not null, indexed|
 |created_at	  |datetime	|not null|
 |updated_at	  |datetime	|not null|
@@ -34,12 +34,12 @@
 |user_id	          |integer	|not null, indexed, foreign key|
 |restaurant_id	          |integer	|not null, indexed, foreign key|
 |comment	  |string	|not null|
-|rating	  |float	|not null|
+|rating	  |integer	|not null|
 |created_at	  |datetime	|not null|
 |updated_at	  |datetime	|not null|
 
 * index on user_id, unique: false
-* index on resturant_id, unique: false
+* index on restaurant_id, unique: false
 
 # reservations
 | column name	  | data type	| details |
@@ -53,4 +53,4 @@
 |updated_at	  |datetime	|not null|
 
 * index on user_id, unique: false
-* index on resturant_id, unique: false
+* index on restaurant_id, unique: false
