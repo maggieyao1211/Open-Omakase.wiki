@@ -1,4 +1,4 @@
-* /           - mainPage
-* /resturants - resturantsIndex
-* /resturants/:resturantID - resturantShow
-* /users      - userShow
+* /           - splash main page
+* /restaurants - restaurants index page
+* /restaurants/:restaurantID - restaurant show page with comments and ratings
+* /users      - user show page with current reservations
