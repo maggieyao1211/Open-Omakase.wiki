@@ -20,16 +20,12 @@
 |name	  |string	|not null, indexed|
 |price_level	          |string	|not null, indexed|
 |rating   |float	|not null, indexed|
-|available_times	  |string	|not null, indexed|
-|available_dates	  |string	|not null, indexed|
 |created_at	  |datetime	|not null|
 |updated_at	  |datetime	|not null|
 
 * index on name, unique: false
 * index on price_level, unique: false
 * index on rating, unique: false
-* index on available_times, unique: false
-* index on available_dates, unique: false
 
 # reviews
 | column name	  | data type	| details |
