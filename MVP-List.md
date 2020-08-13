@@ -4,10 +4,11 @@ Summary: 
 OpenTable is an online restaurant-reservation service app. The service allows users to search for restaurants and reservations based on such parameters as dates, times, cuisine, and price range.
 
 Key Feature Set:
-1. Create and search restaurants
-2. Users can sign up and log in on the app, and make reservations by dates, times
-3. Users can rating/comments on the restaurant page.
-4. Users can Discover/explore restaurants by cities/areas
+1. Users can create/update restaurants
+2. Users can sign up and log in on the app
+3. Users can rating/comments on the restaurant page
+4. Users can discover/explore restaurants by cities/areas
+5. Users can make/cancel reservation on restaurant
 
 
 ***
