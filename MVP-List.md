@@ -11,7 +11,7 @@ Key Feature Set:
 
 # MVP List
 
-## 1. Hosting on Heroku(08/14/2020)
+## 1. Hosting on Heroku (08/14/2020)
 
 ## 2. New account creation, login, and guest/demo login (08/16/2018, 2 days)
 * Users can sign up, sign in, log out
