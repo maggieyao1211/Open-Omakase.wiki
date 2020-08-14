@@ -1,5 +1,5 @@
 # users
-| column name	  | data type	| details |
+|column name	  |data type	|details |
 | ------------- |:-------------:| -----:|
 |id	          |integer	|not null, primary key|
 |username	  |string	|not null, indexed, unique|
@@ -14,7 +14,7 @@
 * index on session_token, unique: true
 
 # restaurants
-| column name	  | data type	| details |
+|column name	  |data type	|details |
 | ------------- |:-------------:| -----:|
 |id	          |integer	|not null, primary key|
 |name	  |string	|not null, indexed|
@@ -28,7 +28,7 @@
 * index on rating, unique: false
 
 # reviews
-| column name	  | data type	| details |
+|column name	  |data type	|details |
 | ------------- |:-------------:| -----:|
 |id	          |integer	|not null, primary key|
 |user_id	          |integer	|not null, indexed, foreign key|
@@ -42,7 +42,7 @@
 * index on restaurant_id, unique: false
 
 # reservations
-| column name	  | data type	| details |
+|column name	  |data type	|details |
 | ------------- |:-------------:| -----:|
 |id	          |integer	|not null, primary key|
 |user_id	          |integer	|not null, indexed, foreign key|
