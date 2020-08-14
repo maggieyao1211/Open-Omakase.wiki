@@ -1,4 +1,4 @@
-# users
+# `users`
 |column name	  |data type	|details |
 | ------------- |:-------------:| -----:|
 |`id`	          |integer	|not null, primary key|
@@ -9,11 +9,11 @@
 |`created_at`	  |datetime	|not null|
 |`updated_at`	  |datetime	|not null|
 
-* index on `username`, unique: true
-* index on `email`, unique: true
-* index on `session_token`, unique: true
+* index on `username, unique: true`
+* index on `email, unique: true`
+* index on `session_token, unique: true`
 
-# restaurants
+# `restaurants`
 |column name	  |data type	|details |
 | ------------- |:-------------:| -----:|
 |`id`	          |integer	|not null, primary key|
@@ -24,12 +24,12 @@
 |`created_at`	  |datetime	|not null|
 |`updated_at`	  |datetime	|not null|
 
-* index on `name`, unique: false
-* index on `price_level`, unique: false
-* index on `rating`, unique: false
-* index on `city_id`, unique: false
+* index on `name, unique: false`
+* index on `price_level, unique: false`
+* index on `rating, unique: false`
+* index on `city_id, unique: false`
 
-# reviews
+# `reviews`
 |column name	  |data type	|details |
 | ------------- |:-------------:| -----:|
 |`id`	          |integer	|not null, primary key|
@@ -40,10 +40,10 @@
 |`created_at`	  |datetime	|not null|
 |`updated_at`	  |datetime	|not null|
 
-* index on `user_id`, unique: false
-* index on `restaurant_id`, unique: false
+* index on `user_id, unique: false`
+* index on `restaurant_id, unique: false`
 
-# reservations
+# `reservations`
 |column name	  |data type	|details |
 | ------------- |:-------------:| -----:|
 |`id`	          |integer	|not null, primary key|
@@ -54,10 +54,10 @@
 |`created_at`	  |datetime	|not null|
 |`updated_at`	  |datetime	|not null|
 
-* index on `user_id`, unique: false
-* index on `restaurant_id`, unique: false
+* index on `user_id, unique: false`
+* index on `restaurant_id, unique: false`
 
-# citys
+# `citys`
 |column name	  |data type	|details |
 | ------------- |:-------------:| -----:|
 |`id`	          |integer	|not null, primary key|
@@ -65,4 +65,4 @@
 |`created_at`	  |datetime	|not null|
 |`updated_at`	  |datetime	|not null|
 
-* index on `name`, unique: false
+* index on `name, unique: false`
