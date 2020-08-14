@@ -20,12 +20,14 @@
 |`name`	  |string	|not null, indexed|
 |`price_level`	        |integer	|not null, indexed|
 |`rating`   |float	|not null, indexed|
+|`city_id`  |integer    |not null, indexed, foreign key|
 |`created_at`	  |datetime	|not null|
 |`updated_at`	  |datetime	|not null|
 
 * index on name, unique: false
 * index on price_level, unique: false
 * index on rating, unique: false
+* index on city_id, unique: false
 
 # reviews
 |column name	  |data type	|details |
@@ -54,3 +56,13 @@
 
 * index on user_id, unique: false
 * index on restaurant_id, unique: false
+
+# citys
+|column name	  |data type	|details |
+| ------------- |:-------------:| -----:|
+|`id`	          |integer	|not null, primary key|
+|`name`	  |string	|not null, indexed        |
+|`created_at`	  |datetime	|not null|
+|`updated_at`	  |datetime	|not null|
+
+* index on name, unique: false
