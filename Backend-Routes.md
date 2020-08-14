@@ -15,7 +15,7 @@
 
 # reviews
 * `GET /api/restaurants/:restaurant_id/reviews` - returns reviews for this restaurant
-* `POST /api/restaurants/:restaurant_id/reviews` - creates a review for a restaurant
+* `POST /api/reviews` - creates a review for a restaurant
 
 # reservations
 * `GET /api/users/:user_id/reservations` - returns reservations for current user
