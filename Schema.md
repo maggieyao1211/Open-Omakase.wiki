@@ -9,9 +9,9 @@
 |`created_at`	  |datetime	|not null|
 |`updated_at`	  |datetime	|not null|
 
-* index on username, unique: true
-* index on email, unique: true
-* index on session_token, unique: true
+* index on `username`, unique: true
+* index on `email`, unique: true
+* index on `session_token`, unique: true
 
 # restaurants
 |column name	  |data type	|details |
@@ -24,10 +24,10 @@
 |`created_at`	  |datetime	|not null|
 |`updated_at`	  |datetime	|not null|
 
-* index on name, unique: false
-* index on price_level, unique: false
-* index on rating, unique: false
-* index on city_id, unique: false
+* index on `name`, unique: false
+* index on `price_level`, unique: false
+* index on `rating`, unique: false
+* index on `city_id`, unique: false
 
 # reviews
 |column name	  |data type	|details |
@@ -40,8 +40,8 @@
 |`created_at`	  |datetime	|not null|
 |`updated_at`	  |datetime	|not null|
 
-* index on user_id, unique: false
-* index on restaurant_id, unique: false
+* index on `user_id`, unique: false
+* index on `restaurant_id`, unique: false
 
 # reservations
 |column name	  |data type	|details |
@@ -54,8 +54,8 @@
 |`created_at`	  |datetime	|not null|
 |`updated_at`	  |datetime	|not null|
 
-* index on user_id, unique: false
-* index on restaurant_id, unique: false
+* index on `user_id`, unique: false
+* index on `restaurant_id`, unique: false
 
 # citys
 |column name	  |data type	|details |
@@ -65,4 +65,4 @@
 |`created_at`	  |datetime	|not null|
 |`updated_at`	  |datetime	|not null|
 
-* index on name, unique: false
+* index on `name`, unique: false
