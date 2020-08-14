@@ -9,7 +9,7 @@
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
 
-# resturants
+# restaurants
 * `GET /api/restaurants` - returns relevant restaurants (filtered by `data`/`params`)
 * `GET /api/restaurants/:id` - returns restaurant
 
