@@ -68,7 +68,8 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    reviewForm: ["Comment body cannot be blank"],
+    reviewForm: ["Comment body cannot be blank", "Rating must be chosen"],
+    restaurantForm: ["Please enter restaurant name", "Price level must be set"],
   },
   session: { currentUserId: 25 }
 }
