@@ -20,6 +20,7 @@
 # reservations
 * GET /api/users/:user_id/reservations - returns reservations for current user
 * POST /api/reservations - creates a reservation for current user on a restaurant
+* DELETE /api
 
 # citys
 * GET /api/citys/:city+id - returns all restaurants for this city
