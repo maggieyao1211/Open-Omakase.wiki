@@ -11,7 +11,7 @@ Key Feature Set:
 
 # MVP List
 
-## 1.Hosting on Heroku(08/14/2020). 
+## 1. Hosting on Heroku(08/14/2020)
 
 ## 2. New account creation, login, and guest/demo login (08/16/2018, 2 days)
 * Users can sign up, sign in, log out
@@ -25,19 +25,19 @@ Key Feature Set:
 * Users can delete reservations.
 * Users have a profile show their own reservations
  
-## 4.Users search restaurants(08/20/2018, 2 days)
+## 4. Users search restaurants(08/20/2018, 2 days)
 * Search restaurant by date, time, location, and price range
 
-## 5.Users discover and explore restaurant through the cities list (08/22/2018, 2 days)
+## 5. Users discover and explore restaurant through the cities list (08/22/2018, 2 days)
 * Users can click the city name and redirect to the the list of restaurants of that city
 * Users can click the restaurant in the Take Out Now section and go to the restaurant page
 
 
-## 6.Users reviews (08/24/2018, 2 days)
+## 6. Users reviews (08/24/2018, 2 days)
 * Users logged in can create reviews
 * Users can edit existing reviews 
 
-## 7.Production README (08/25/2018, 0.5 days)
+## 7. Production README (08/25/2018, 0.5 days)
 
 
 ***
