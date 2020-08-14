@@ -19,11 +19,17 @@
     users: {
       3: {
         id: 3,
-        username: "Bidiu",      
+        username: "Bidiu",
+        email: "bidiu@gmail.com",
+        password_digest: "aksjdhkajhskjzhxkjchjzkx",
+        session_token: "a1o9209zlxjncjlzkx",
       },
       4: {
         id: 4,
-        username: "Meimei",      
+        username: "Meimei",
+        email: "meimei@gmail.com",
+        password_digest: "ckvhbc8v9byu9hcj",
+        session_token: "weuryh9zkcjcv", 
       },
     },
      restaurants: {
