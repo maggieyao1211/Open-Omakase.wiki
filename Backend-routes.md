@@ -10,7 +10,7 @@
 * `DELETE /api/session` - log out
 
 # resturants
-* `GET /api/restaurants` - returns relevant restaurants (filtered by data/params)
+* `GET /api/restaurants` - returns relevant restaurants (filtered by `data`/`params`)
 * `GET /api/restaurants/:id` - returns restaurant
 
 # reviews
