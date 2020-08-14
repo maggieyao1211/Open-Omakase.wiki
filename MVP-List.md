@@ -18,14 +18,14 @@ Key Feature Set:
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (creating reviews, make and cancel reservations)
 
-## 3. Users make and cancel reservations 08/18/2018, 2 days
+## 3. Users make and cancel reservations (08/18/2018, 2 days)
 * Users can create reservations after they log in/ sign up
 * Users can update(change) reservations.
 * Users can read their reservations once reserved successfully
 * Users can delete reservations.
 * Users have a profile show their own reservations
  
-## 4. Users search restaurants(08/20/2018, 2 days)
+## 4. Users search restaurants (08/20/2018, 2 days)
 * Search restaurant by date, time, location, and price range
 
 ## 5. Users discover and explore restaurant through the cities list (08/22/2018, 2 days)
