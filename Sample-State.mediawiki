@@ -32,20 +32,36 @@
         session_token: "weuryh9zkcjcv", 
       },
     },
-     restaurants: {
-       5: {
-         id: 5,
-         name: "Kinjo",
-         price_level: 4,
-         rating: 4.5,
-       },
-       6: {
-         id: 6,
-         name: "French Laundry",
-         price_level: 5,
-         rating: 4.75,
-       },
-     },
+    restaurants: {
+      5: {
+        id: 5,
+        name: "Kinjo",
+        price_level: 4,
+        rating: 4.5,
+      },
+      6: {
+        id: 6,
+        name: "French Laundry",
+        price_level: 5,
+        rating: 4.75,
+      },
+    },
+    reservations {
+      100: {
+       id: 100,
+       user_id: 3,
+       restaurant_id: 5,
+       reserve_time: 2020-08-25,
+       special_notice: "No cinnamon please",  
+      },
+      101: {
+       id: 101,
+       user_id: 4,
+       restaurant_id: 6,
+       reserve_time: 2020-12-11,
+       special_notice: "Birthday Party!",  
+      },
+    },
   },
   ui: {
     loading: true/false
