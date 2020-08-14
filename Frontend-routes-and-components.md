@@ -1,9 +1,24 @@
-* **/** - splash main page
+# Frontend Routes
+Our components are organized as follows:
+* Root
+  * App
+    * GreetingBar
+    * (main component goes here)
+    * Footer
 
-* **/restaurants** - restaurants index page
+The following routes, defined in App, will render components between `GreetingBar` and `Footer`.
 
-* /**restaurants/:restaurantID** - restaurant show page with comments and ratings
+* `/`
+  * splash main page
 
-* **/users** - user show page with current reservations
+* `/restaurants`
+  * restaurants index page
 
-* **/citys/:city_id** - city show page with all restaurants
+* `/restaurants/:restaurantID`
+   * restaurant show page with comments and ratings
+
+* `/users`
+   * user show page with current reservations
+
+* `/citys/:city_id`
+   * city show page with all restaurants
