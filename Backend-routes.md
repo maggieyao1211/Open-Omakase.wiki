@@ -23,4 +23,4 @@
 * DELETE /api
 
 # citys
-* GET /api/citys/:city+id - returns all restaurants for this city
+* GET /api/citys/:city_id - returns all restaurants for this city
