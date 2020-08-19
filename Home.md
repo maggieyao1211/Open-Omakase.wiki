@@ -1,6 +1,6 @@
 Welcome to the Open-Omakase wiki!
 
-[Open Omakase](https://github.com/maggieyao1211/Open-Omakase/wiki)
+Link to App [Open-Omakase](https://open-omakase.herokuapp.com/#/)
 
 * [MVP list](https://github.com/maggieyao1211/Open-Omakase/wiki/MVP-List)
 * [Schema](https://github.com/maggieyao1211/Open-Omakase/wiki/Schema)
