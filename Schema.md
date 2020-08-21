@@ -18,6 +18,10 @@
 | ------------- |:-------------:| -----:|
 |`id`	          |integer	|not null, primary key|
 |`name`	  |string	|not null, indexed|
+|`website_url`	  |string	||
+|`address`	  |string	|not null|
+|`zip_code`	  |string	|not null|
+|`phone_number`	  |string	|not null|
 |`price_level`	        |integer	|not null, indexed|
 |`rating`   |float	|not null, indexed|
 |`city_id`  |integer    |not null, indexed, foreign key|
