@@ -21,9 +21,9 @@
 |`website_url`	  |string	||
 |`address`	  |string	|not null|
 |`zip_code`	  |string	|not null|
-|`phone_number`	  |string	|not null|
+|`phone_number`	  |string	||
 |`price_level`	        |integer	|not null, indexed|
-|`rating`   |float	|not null, indexed|
+|`average_rating`   |float	|not null, indexed|
 |`city_id`  |integer    |not null, indexed, foreign key|
 |`created_at`	  |datetime	|not null|
 |`updated_at`	  |datetime	|not null|
