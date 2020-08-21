@@ -30,7 +30,7 @@
 
 * index on `name, unique: false`
 * index on `price_level, unique: false`
-* index on `rating, unique: false`
+* index on `average_rating, unique: false`
 * index on `city_id, unique: false`
 
 # `reviews`
