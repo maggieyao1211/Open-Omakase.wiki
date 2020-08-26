@@ -53,7 +53,8 @@
 |`id`	          |integer	|not null, primary key|
 |`user_id`	          |integer	|not null, indexed, foreign key|
 |`restaurant_id`	          |integer	|not null, indexed, foreign key|
-|`reserve_time`             |datetime     |not null|
+|`reserve_date`             |string     |not null|
+|`reserve_time`             |string     |not null|
 |`special_notice`	  |string	|        |
 |`created_at`	  |datetime	|not null|
 |`updated_at`	  |datetime	|not null|
